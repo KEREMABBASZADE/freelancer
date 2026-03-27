@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Karam Abbaszade - Junior Frontend Developer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Prompt&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Karam Abbaszade | Contact</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header__inner">
+      <div class="container">
+        <nav class="main-nav">
+          <img
+            src="img/logo.png"
+            alt="Karam Abbaszade Logo"
+            class="main-nav__logo"
+          />
+          <ul class="main-nav__items">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Section A: Form -->
+    <section id="contact-a" class="text-center py-3">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="border-bottom"></div>
+        <p class="lead">
+          Feel free to get in touch with me for collaborations, freelance
+          projects, or any questions you may have.
+        </p>
+        <form action="#" method="POST">
+          <div class="form-fields">
+            <input
+              type="text"
+              class="name input"
+              name="fullname"
+              id="fullname"
+              placeholder="Name"
+              required
+            />
+            <input
+              type="email"
+              class="email input"
+              name="email"
+              id="email"
+              placeholder="Email"
+              required
+            />
+            <input
+              type="text"
+              class="subject input"
+              name="subject"
+              id="subject"
+              placeholder="Subject"
+              required
+            />
+            <input
+              type="tel"
+              class="phone input"
+              name="phone"
+              id="phone"
+              placeholder="Phone"
+            />
+            <!-- FIX: name="message" idi, "message input" deyil -->
+            <textarea
+              class="message"
+              name="message"
+              id="message"
+              placeholder="Enter Message"
+              required
+            ></textarea>
+            <button type="submit" class="btn-dark">Submit</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section B: Contact Info -->
+    <section id="contact-b" class="bg-primary py-4">
+      <div class="container">
+        <div class="contact-info">
+          <div>
+            <i class="fas fa-envelope fa-2x" aria-hidden="true"></i>
+            <h3>Email</h3>
+            <p>
+              <a href="mailto:keremabbaszadee@gmail.com" style="color: #fff"
+                >keremabbaszadee@gmail.com</a
+              >
+            </p>
+          </div>
+          <div>
+            <i class="fas fa-phone fa-2x" aria-hidden="true"></i>
+            <h3>Phone</h3>
+            <p>
+              <a href="tel:+994514525452" style="color: #fff"
+                >(+994) 51 452 54 52</a
+              >
+            </p>
+          </div>
+          <div>
+            <i class="fas fa-address-card fa-2x" aria-hidden="true"></i>
+            <h3>Address</h3>
+            <p>Baku, Azerbaijan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="main-footer">
+      <div class="footer-content container">
+        <p>Copyright &copy; 2026 Karam Abbaszade. All Rights Reserved.</p>
+        <div class="social">
+          <a href="#" rel="noopener noreferrer" aria-label="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="#" rel="noopener noreferrer" aria-label="Twitter"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="#" rel="noopener noreferrer" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" rel="noopener noreferrer" aria-label="YouTube"
+            ><i class="fab fa-youtube"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FIX: script əlavə edildi -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
